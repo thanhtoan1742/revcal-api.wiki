@@ -1,0 +1,1 @@
+Commit convention follow [standard described in the revcal-web](https://github.com/thanhtoan1742/revcal-web/wiki/Code-Base).
